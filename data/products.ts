@@ -14,7 +14,6 @@ export const products: Product[] = [
     pages: 10000,
     price: 178.00,
     asin: 'B07S57XLCG',
-    image: 'https://m.media-amazon.com/images/I/61Mh0aPBkqL._AC_SL1000_.jpg',
     inStock: false,
     stockQty: 0,
     badge: 'Best Seller',
@@ -65,7 +64,6 @@ export const products: Product[] = [
     pages: 18000,
     price: 145.00,
     asin: 'B015H31XZ0',
-    image: 'https://m.media-amazon.com/images/I/51XbSPWFAbL._AC_SL1000_.jpg',
     inStock: false,
     stockQty: 0,
     badge: 'Alta Capacità',
@@ -117,7 +115,6 @@ export const products: Product[] = [
     pages: 3500,
     price: 116.00,
     asin: 'B01MQ2GI8J',
-    image: 'https://m.media-amazon.com/images/I/51pVEwJ3MWL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 16,
     compatiblePrinters: [
@@ -143,7 +140,6 @@ export const products: Product[] = [
     pages: 2800,
     price: 113.00,
     asin: 'B00UBMO61G',
-    image: 'https://m.media-amazon.com/images/I/51KXuPaKWDL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 26,
     compatiblePrinters: [
@@ -226,7 +222,6 @@ export const products: Product[] = [
     pages: 6500,
     price: 130.00,
     asin: 'B0156KULRA',
-    image: 'https://m.media-amazon.com/images/I/61T-p3YMULL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 39,
     compatiblePrinters: [
@@ -313,7 +308,6 @@ export const products: Product[] = [
     pages: 7500,
     price: 155.00,
     asin: 'B07RZVBRN6',
-    image: 'https://m.media-amazon.com/images/I/61pQFBPVQHL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 22,
     compatiblePrinters: [
@@ -396,7 +390,6 @@ export const products: Product[] = [
     pages: 3000,
     price: 99.00,
     asin: 'B07FXTFBY9',
-    image: 'https://m.media-amazon.com/images/I/71JnGKbTbGL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 39,
     compatiblePrinters: [
@@ -474,7 +467,6 @@ export const products: Product[] = [
     pages: 3500,
     price: 144.00,
     asin: 'B00JMXJFHU',
-    image: 'https://m.media-amazon.com/images/I/71mXAiqBnZL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 7,
     compatiblePrinters: [
@@ -526,7 +518,6 @@ export const products: Product[] = [
     price: 112.00,
     badge: 'Più Venduto',
     asin: 'B06VW5K7Q1',
-    image: 'https://m.media-amazon.com/images/I/71LBzxFjksL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 13,
     compatiblePrinters: [
@@ -598,7 +589,6 @@ export const products: Product[] = [
     pages: 6000,
     price: 119.00,
     asin: 'B0CJ39XCWS',
-    image: 'https://m.media-amazon.com/images/I/71ZqFBuMlML._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 102,
     compatiblePrinters: [
@@ -652,7 +642,6 @@ export const products: Product[] = [
     pages: 75000,
     price: 185.78,
     asin: 'B0CJ3B5SDV',
-    image: 'https://m.media-amazon.com/images/I/61H6oJMLJQL._AC_SL1000_.jpg',
     inStock: true,
     stockQty: 57,
     compatiblePrinters: [
