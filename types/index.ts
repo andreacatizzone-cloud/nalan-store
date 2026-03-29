@@ -13,6 +13,7 @@ export interface Product {
   price: number
   oldPrice?: number
   asin: string
+  image?: string
   inStock: boolean
   stockQty: number
   compatiblePrinters: string[]
